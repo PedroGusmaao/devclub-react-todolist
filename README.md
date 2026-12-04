@@ -1,16 +1,41 @@
-# React + Vite
+# 📝 To-Do List - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação de lista de tarefas interativa desenvolvida durante o módulo de React da formação DevClub, ministrada pelo Rodolfo Mori.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologias Utilizadas
 
-## React Compiler
+- **React.js** (Functional Components & Hooks)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Vite** (Build Tool)
 
-## Expanding the ESLint configuration
+- **Styled-Components** (CSS-in-JS com estilização dinâmica)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **UUID** (Geração de IDs únicos)
+
+- **React Icons** (Ícones visuais)
+
+---
+
+## ✨ Funcionalidades
+
+- [x] Adicionar novas tarefas
+
+- [x] Validação com `trim()` para impedir tarefas em branco
+
+- [x] Limpeza automática do campo após a adição (*Controlled Component*)
+
+- [x] Alternar status da tarefa (pendente / concluída) com feedback visual
+
+- [x] Deletar tarefas individualmente usando `.filter()`
+
+- [x] Mensagem personalizada de estado vazio quando não há tarefas pendentes
+
+---
+
+## 💻 Como Rodar o Projeto Localmente
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/PedroGusmaao/devclub-react-todolist.git 
